@@ -22,6 +22,6 @@
 + `PATCH /api/posts/:id` - edit a post
 + `DELETE /api/posts/:id` - remove a post
 
-### `likes`
-+ `POST /api/likes` - like a post
-+ `DELETE /api/likes/:id` - unlike a post
+### `comments`
++ `POST /api/comments` - comment on a post
++ `DELETE /api/comments/:id` - delete a comment
