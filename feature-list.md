@@ -14,9 +14,9 @@
   + Users can view a list posts
   + Logged in users can edit existing posts
 
-### 4. Likes (06/20, 2 days)
-  + Logged in users can 'like' posts
-  + The like count is displayed for each post
+### 4. Comments (06/20, 2 days)
+  + Logged in users can 'comment' on posts
+  + The comments are displayed for each post
 
 ### 5. Dashboard and Profile (06/22, 1 day)
   + Users have a private dashboard of other user's posts
