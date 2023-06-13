@@ -7,3 +7,4 @@ Welcome to the FullStack wiki!
 + [Feature List](feature-list)
 + [Schema](schema)
 + [Backend Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
