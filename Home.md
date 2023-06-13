@@ -6,5 +6,6 @@ Welcome to the FullStack wiki!
 
 + [Feature List](feature-list)
 + [Schema](schema)
++ [State Shape](state-shape)
 + [Backend Routes](backend-routes)
 + [Frontend Routes](frontend-routes)
