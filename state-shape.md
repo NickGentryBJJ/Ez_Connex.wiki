@@ -4,43 +4,45 @@
     posts: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        body: "Heres a job",
         authorId: 11,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        body: "Heres how to get a job...",
         authorId: 25,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
+        body: "Don't feel bad about not getting a job. You got this!",
         authorId: 11,
       }
     },
     users: {
       1: {
         id: 1,
-        username: "blue_macaw",
-        imgUrl: null       
+        email: "demo@email.com",
+        firstName: "Cpt",
+        lastName: "Demo",
       },
       2: {
         id: 2,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        email: "nick@email.com",
+        firstName: "Nicholas",
+        lastName: "Gentry",
       }
     },
     comments: {
         1: {
            id: 1, 
            userId: 2,
-           body: "bluebirds are blue"
+           body: "This job looks cool."
            postId: 1
         }
         2: {
            id: 2,
            userId: 1,
-           body: "why so blue?"
+           body: "Easier said then done..."
            postId: 2
         }
     }
