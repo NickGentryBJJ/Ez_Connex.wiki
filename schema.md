@@ -44,6 +44,5 @@
 
 + `user_id` references `users`  
 + `post_id` references `posts`
-+ index on `[:post_id, :user_id], unique: true`
 + `belongs_to post`
 + `belongs_to user`
