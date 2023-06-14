@@ -6,10 +6,14 @@
 + `/feed`
   + `PostIndex`
     + `PostIndexItem`
+      + `CommentIndex`
+        + `CommentIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
   + `PostIndex`
     + `PostIndexItem`
+      + `CommentIndex`
+        + `CommentIndexItem`
 + `/posts/new`
   + `PostForm`
 + `/posts/:postId`
