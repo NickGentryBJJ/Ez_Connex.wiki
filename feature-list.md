@@ -1,6 +1,6 @@
 #  Feature List
 
-(witty name here...), a LinkedIn clone, is a social media application that allows users to make connections with other users/jobs to find job.  It also will allow jobs to put out openings for positions.
+EZConnex, a LinkedIn clone, is a social media application that allows users to make connections with other users/jobs to find job.  It also will allow jobs to put out openings for positions.
 
 ### 1. Hosting (06/16/2023)
 
