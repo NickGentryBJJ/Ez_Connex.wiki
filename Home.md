@@ -2,7 +2,7 @@ Welcome to the FullStack wiki!
 
 # FullStack Design Documents
 
-[(wittyname) Live]()
+[EZConnex Live]()
 
 + [Feature List](feature-list)
 + [Schema](schema)
