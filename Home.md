@@ -2,7 +2,7 @@ Welcome to the FullStack wiki!
 
 # FullStack Design Documents
 
-[EZConnex Live]()
+[EZConnex Live](https://ezconnex.onrender.com/posts)
 
 + [Feature List](feature-list)
 + [Schema](schema)
